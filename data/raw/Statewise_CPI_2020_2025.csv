@@ -1,0 +1,217 @@
+State,Year,Month,Rural_CPI,Urban_CPI,Combined_CPI
+Andhra Pradesh,2020,January,170.8,170.8,170.8
+Andhra Pradesh,2021,January,181.1,181.1,181.1
+Andhra Pradesh,2022,January,191.8,191.8,191.8
+Andhra Pradesh,2023,January,188.0,188.0,188.0
+Andhra Pradesh,2024,January,196.5,196.5,196.5
+Andhra Pradesh,2025,January,199.2,199.2,199.2
+Arunachal Pradesh,2020,January,178.5,178.5,178.5
+Arunachal Pradesh,2021,January,183.2,183.2,183.2
+Arunachal Pradesh,2022,January,190.1,190.1,190.1
+Arunachal Pradesh,2023,January,185.9,185.9,185.9
+Arunachal Pradesh,2024,January,199.1,199.1,199.1
+Arunachal Pradesh,2025,January,200.8,200.8,200.8
+Assam,2020,January,171.9,171.9,171.9
+Assam,2021,January,179.1,179.1,179.1
+Assam,2022,January,189.8,189.8,189.8
+Assam,2023,January,184.4,184.4,184.4
+Assam,2024,January,198.5,198.5,198.5
+Assam,2025,January,194.8,194.8,194.8
+Bihar,2020,January,169.2,169.2,169.2
+Bihar,2021,January,175.2,175.2,175.2
+Bihar,2022,January,185.2,185.2,185.2
+Bihar,2023,January,179.6,179.6,179.6
+Bihar,2024,January,196.8,196.8,196.8
+Bihar,2025,January,192.1,192.1,192.1
+Chattisgarh,2020,January,164.2,164.2,164.2
+Chattisgarh,2021,January,169.5,169.5,169.5
+Chattisgarh,2022,January,179.6,179.6,179.6
+Chattisgarh,2023,January,175.3,175.3,175.3
+Chattisgarh,2024,January,190.4,190.4,190.4
+Chattisgarh,2025,January,186.9,186.9,186.9
+Delhi,2020,January,161.6,161.6,161.6
+Delhi,2021,January,164.9,164.9,164.9
+Delhi,2022,January,169.5,169.5,169.5
+Delhi,2023,January,168.6,168.6,168.6
+Delhi,2024,January,171.5,171.5,171.5
+Delhi,2025,January,175.0,175.0,175.0
+Goa,2020,January,165.3,165.3,165.3
+Goa,2021,January,170.2,170.2,170.2
+Goa,2022,January,177.8,177.8,177.8
+Goa,2023,January,175.8,175.8,175.8
+Goa,2024,January,182.7,182.7,182.7
+Goa,2025,January,187.6,187.6,187.6
+Gujarat,2020,January,161.5,161.5,161.5
+Gujarat,2021,January,167.5,167.5,167.5
+Gujarat,2022,January,178.9,178.9,178.9
+Gujarat,2023,January,175.1,175.1,175.1
+Gujarat,2024,January,187.4,187.4,187.4
+Gujarat,2025,January,187.3,187.3,187.3
+Haryana,2020,January,164.8,164.8,164.8
+Haryana,2021,January,171.0,171.0,171.0
+Haryana,2022,January,182.5,182.5,182.5
+Haryana,2023,January,182.3,182.3,182.3
+Haryana,2024,January,193.8,193.8,193.8
+Haryana,2025,January,194.8,194.8,194.8
+Himachal Pradesh,2020,January,163.4,163.4,163.4
+Himachal Pradesh,2021,January,167.8,167.8,167.8
+Himachal Pradesh,2022,January,176.8,176.8,176.8
+Himachal Pradesh,2023,January,174.3,174.3,174.3
+Himachal Pradesh,2024,January,183.7,183.7,183.7
+Himachal Pradesh,2025,January,185.1,185.1,185.1
+Jharkhand,2020,January,169.8,169.8,169.8
+Jharkhand,2021,January,175.6,175.6,175.6
+Jharkhand,2022,January,186.3,186.3,186.3
+Jharkhand,2023,January,181.0,181.0,181.0
+Jharkhand,2024,January,192.3,192.3,192.3
+Jharkhand,2025,January,192.6,192.6,192.6
+Karnataka,2020,January,174.5,174.5,174.5
+Karnataka,2021,January,180.8,180.8,180.8
+Karnataka,2022,January,192.4,192.4,192.4
+Karnataka,2023,January,188.2,188.2,188.2
+Karnataka,2024,January,200.6,200.6,200.6
+Karnataka,2025,January,203.2,203.2,203.2
+Kerala,2020,January,175.5,175.5,175.5
+Kerala,2021,January,181.3,181.3,181.3
+Kerala,2022,January,193.2,193.2,193.2
+Kerala,2023,January,188.2,188.2,188.2
+Kerala,2024,January,202.3,202.3,202.3
+Kerala,2025,January,213.6,213.6,213.6
+Madhya Pradesh,2020,January,170.9,170.9,170.9
+Madhya Pradesh,2021,January,177.6,177.6,177.6
+Madhya Pradesh,2022,January,188.2,188.2,188.2
+Madhya Pradesh,2023,January,184.0,184.0,184.0
+Madhya Pradesh,2024,January,196.3,196.3,196.3
+Madhya Pradesh,2025,January,193.9,193.9,193.9
+Maharashtra,2020,January,168.6,168.6,168.6
+Maharashtra,2021,January,174.2,174.2,174.2
+Maharashtra,2022,January,184.1,184.1,184.1
+Maharashtra,2023,January,179.8,179.8,179.8
+Maharashtra,2024,January,190.9,190.9,190.9
+Maharashtra,2025,January,192.0,192.0,192.0
+Manipur,2020,January,176.5,176.5,176.5
+Manipur,2021,January,187.0,187.0,187.0
+Manipur,2022,January,199.6,199.6,199.6
+Manipur,2023,January,196.1,196.1,196.1
+Manipur,2024,January,224.7,224.7,224.7
+Manipur,2025,January,214.8,214.8,214.8
+Meghalaya,2020,January,161.3,161.3,161.3
+Meghalaya,2021,January,168.2,168.2,168.2
+Meghalaya,2022,January,178.9,178.9,178.9
+Meghalaya,2023,January,172.9,172.9,172.9
+Meghalaya,2024,January,181.9,181.9,181.9
+Meghalaya,2025,January,181.2,181.2,181.2
+Mizoram,2020,January,172.1,172.1,172.1
+Mizoram,2021,January,179.3,179.3,179.3
+Mizoram,2022,January,190.5,190.5,190.5
+Mizoram,2023,January,185.2,185.2,185.2
+Mizoram,2024,January,192.7,192.7,192.7
+Mizoram,2025,January,193.8,193.8,193.8
+Nagaland,2020,January,174.2,174.2,174.2
+Nagaland,2021,January,181.6,181.6,181.6
+Nagaland,2022,January,192.8,192.8,192.8
+Nagaland,2023,January,186.5,186.5,186.5
+Nagaland,2024,January,196.2,196.2,196.2
+Nagaland,2025,January,197.9,197.9,197.9
+Orissa,2020,January,170.1,170.1,170.1
+Orissa,2021,January,175.9,175.9,175.9
+Orissa,2022,January,187.2,187.2,187.2
+Orissa,2023,January,181.8,181.8,181.8
+Orissa,2024,January,201.2,201.2,201.2
+Orissa,2025,January,197.5,197.5,197.5
+Punjab,2020,January,164.5,164.5,164.5
+Punjab,2021,January,170.1,170.1,170.1
+Punjab,2022,January,180.2,180.2,180.2
+Punjab,2023,January,179.5,179.5,179.5
+Punjab,2024,January,187.0,187.0,187.0
+Punjab,2025,January,191.5,191.5,191.5
+Rajasthan,2020,January,169.6,169.6,169.6
+Rajasthan,2021,January,174.9,174.9,174.9
+Rajasthan,2022,January,186.5,186.5,186.5
+Rajasthan,2023,January,185.3,185.3,185.3
+Rajasthan,2024,January,192.8,192.8,192.8
+Rajasthan,2025,January,192.8,192.8,192.8
+Sikkim,2020,January,179.8,179.8,179.8
+Sikkim,2021,January,187.5,187.5,187.5
+Sikkim,2022,January,199.2,199.2,199.2
+Sikkim,2023,January,194.5,194.5,194.5
+Sikkim,2024,January,200.7,200.7,200.7
+Sikkim,2025,January,200.4,200.4,200.4
+Tamil Nadu,2020,January,177.3,177.3,177.3
+Tamil Nadu,2021,January,182.4,182.4,182.4
+Tamil Nadu,2022,January,193.9,193.9,193.9
+Tamil Nadu,2023,January,189.1,189.1,189.1
+Tamil Nadu,2024,January,202.2,202.2,202.2
+Tamil Nadu,2025,January,203.9,203.9,203.9
+Telangana,2020,January,179.5,179.5,179.5
+Telangana,2021,January,185.3,185.3,185.3
+Telangana,2022,January,197.1,197.1,197.1
+Telangana,2023,January,193.4,193.4,193.4
+Telangana,2024,January,203.4,203.4,203.4
+Telangana,2025,January,203.4,203.4,203.4
+Tripura,2020,January,185.2,185.2,185.2
+Tripura,2021,January,191.6,191.6,191.6
+Tripura,2022,January,203.9,203.9,203.9
+Tripura,2023,January,200.1,200.1,200.1
+Tripura,2024,January,214.2,214.2,214.2
+Tripura,2025,January,212.6,212.6,212.6
+Uttar Pradesh,2020,January,171.4,171.4,171.4
+Uttar Pradesh,2021,January,177.2,177.2,177.2
+Uttar Pradesh,2022,January,188.6,188.6,188.6
+Uttar Pradesh,2023,January,185.2,185.2,185.2
+Uttar Pradesh,2024,January,196.8,196.8,196.8
+Uttar Pradesh,2025,January,195.6,195.6,195.6
+Uttarakhand,2020,January,169.8,169.8,169.8
+Uttarakhand,2021,January,175.6,175.6,175.6
+Uttarakhand,2022,January,186.1,186.1,186.1
+Uttarakhand,2023,January,182.5,182.5,182.5
+Uttarakhand,2024,January,192.7,192.7,192.7
+Uttarakhand,2025,January,194.7,194.7,194.7
+West Bengal,2020,January,176.2,176.2,176.2
+West Bengal,2021,January,182.1,182.1,182.1
+West Bengal,2022,January,193.5,193.5,193.5
+West Bengal,2023,January,189.7,189.7,189.7
+West Bengal,2024,January,198.7,198.7,198.7
+West Bengal,2025,January,200.4,200.4,200.4
+Andaman and Nicobar,2020,January,165.8,165.8,165.8
+Andaman and Nicobar,2021,January,171.9,171.9,171.9
+Andaman and Nicobar,2022,January,183.2,183.2,183.2
+Andaman and Nicobar,2023,January,177.0,177.0,177.0
+Andaman and Nicobar,2024,January,198.9,198.9,198.9
+Andaman and Nicobar,2025,January,198.0,198.0,198.0
+Chandigarh,2020,January,164.3,164.3,164.3
+Chandigarh,2021,January,169.8,169.8,169.8
+Chandigarh,2022,January,179.5,179.5,179.5
+Chandigarh,2023,January,172.7,172.7,172.7
+Chandigarh,2024,January,181.9,181.9,181.9
+Chandigarh,2025,January,183.0,183.0,183.0
+Dadra and Nagar Haveli,2020,January,166.5,166.5,166.5
+Dadra and Nagar Haveli,2021,January,172.0,172.0,172.0
+Dadra and Nagar Haveli,2022,January,182.0,182.0,182.0
+Dadra and Nagar Haveli,2023,January,177.7,177.7,177.7
+Dadra and Nagar Haveli,2024,January,188.3,188.3,188.3
+Dadra and Nagar Haveli,2025,January,185.8,185.8,185.8
+Daman and Diu,2020,January,170.3,170.3,170.3
+Daman and Diu,2021,January,175.8,175.8,175.8
+Daman and Diu,2022,January,185.9,185.9,185.9
+Daman and Diu,2023,January,181.0,181.0,181.0
+Daman and Diu,2024,January,196.3,196.3,196.3
+Daman and Diu,2025,January,197.0,197.0,197.0
+Jammu and Kashmir,2020,January,179.2,179.2,179.2
+Jammu and Kashmir,2021,January,184.7,184.7,184.7
+Jammu and Kashmir,2022,January,195.8,195.8,195.8
+Jammu and Kashmir,2023,January,191.0,191.0,191.0
+Jammu and Kashmir,2024,January,203.6,203.6,203.6
+Jammu and Kashmir,2025,January,207.4,207.4,207.4
+Lakshadweep,2020,January,175.1,175.1,175.1
+Lakshadweep,2021,January,181.0,181.0,181.0
+Lakshadweep,2022,January,191.6,191.6,191.6
+Lakshadweep,2023,January,186.8,186.8,186.8
+Lakshadweep,2024,January,195.2,195.2,195.2
+Lakshadweep,2025,January,205.1,205.1,205.1
+Puducherry,2020,January,176.3,176.3,176.3
+Puducherry,2021,January,181.9,181.9,181.9
+Puducherry,2022,January,192.5,192.5,192.5
+Puducherry,2023,January,188.0,188.0,188.0
+Puducherry,2024,January,202.3,202.3,202.3
+Puducherry,2025,January,202.9,202.9,202.9
